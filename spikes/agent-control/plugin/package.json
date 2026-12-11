@@ -1,0 +1,13 @@
+{
+  "name": "agent-device-crabapple",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Throwaway spike: an agent-device provider plugin for Linux-hosted iOS simulators (x86sim) behind wd-bridge.",
+  "license": "MIT",
+  "exports": {
+    "./agent-device": {
+      "import": "./agent-device.mjs"
+    }
+  }
+}

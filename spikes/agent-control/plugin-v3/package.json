@@ -1,0 +1,20 @@
+{
+  "name": "agent-device-crabapple",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Throwaway spike: an agent-device 0.22 provider plugin for Linux-hosted iOS simulators (x86sim) behind crabapple's WebDriver server.",
+  "license": "MIT",
+  "agent-device": {
+    "apiVersion": 3,
+    "provider": "crabapple"
+  },
+  "exports": {
+    "./agent-device": {
+      "import": "./agent-device.mjs"
+    }
+  },
+  "dependencies": {
+    "@agent-device/testmu": "0.22.0"
+  }
+}
